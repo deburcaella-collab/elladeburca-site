@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flat As The Tongue Lies | Ella de Búrca</title>
+  <meta name="description" content="Flat As The Tongue Lies, Ella de Búrca">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="top">
+    <p class="name"><a href="../index.html">Ella de Búrca</a></p>
+    <nav class="menu">
+      <a href="../index.html" aria-current="page">Art</a>
+      <a href="../writing.html">Writing</a>
+      <a href="../about.html">About</a>
+      <a href="../press.html">Press</a>
+    </nav>
+  </header>
+
+  <main class="page work-page">
+    <div class="video first" style="--shape:9 / 16"><iframe src="https://player.vimeo.com/video/296650109" title="Video" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+
+    <h1>Flat As The Tongue Lies</h1>
+
+    <p class="meta">2018<br>Solo show, University of California, Irvine</p>
+
+
+    <section class="minibook spreads" aria-label="Booklet: Language, Writing, Speech, by Allyson Unzicker">
+      <p>Booklet, with the text <i>Language, Writing, Speech</i> by Allyson Unzicker.</p>
+      <ol class="pages" tabindex="0">
+        <li class="sheet"><img src="../images/flat-booklet-1.jpg" alt="Flat As The Tongue Lies, booklet, spread 1 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-2.jpg" alt="Flat As The Tongue Lies, booklet, spread 2 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-3.jpg" alt="Flat As The Tongue Lies, booklet, spread 3 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-4.jpg" alt="Flat As The Tongue Lies, booklet, spread 4 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-5.jpg" alt="Flat As The Tongue Lies, booklet, spread 5 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-6.jpg" alt="Flat As The Tongue Lies, booklet, spread 6 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-7.jpg" alt="Flat As The Tongue Lies, booklet, spread 7 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-8.jpg" alt="Flat As The Tongue Lies, booklet, spread 8 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-9.jpg" alt="Flat As The Tongue Lies, booklet, spread 9 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-10.jpg" alt="Flat As The Tongue Lies, booklet, spread 10 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-11.jpg" alt="Flat As The Tongue Lies, booklet, spread 11 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-12.jpg" alt="Flat As The Tongue Lies, booklet, spread 12 of 13" loading="lazy"></li>
+        <li class="sheet"><img src="../images/flat-booklet-13.jpg" alt="Flat As The Tongue Lies, booklet, spread 13 of 13" loading="lazy"></li>
+      </ol>
+      <div class="bookbar">
+        <button type="button" class="prev" aria-label="Previous page">←</button>
+        <span class="count" aria-live="polite">1 / 13</span>
+        <button type="button" class="next" aria-label="Next page">→</button>
+      </div>
+    </section>
+    <script>
+    (function(){
+      var b=document.querySelector('.minibook'), list=b.querySelector('.pages'), n=list.children.length, c=b.querySelector('.count');
+      function cur(){return Math.round(list.scrollLeft/list.clientWidth);}
+      function go(i){i=Math.max(0,Math.min(n-1,i)); list.scrollTo({left:i*list.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
+      b.querySelector('.prev').onclick=function(){go(cur()-1);};
+      b.querySelector('.next').onclick=function(){go(cur()+1);};
+      list.addEventListener('scroll',function(){c.textContent=(cur()+1)+' / '+n;});
+      list.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(cur()+1);e.preventDefault();} if(e.key==='ArrowLeft'){go(cur()-1);e.preventDefault();}});
+    })();
+    </script>
+
+    <h2>Press</h2>
+
+    <ul class="links">
+      <li><a href="https://irvineweekly.com/exploring-speech-sound-and-source-with-ella-de-burca" target="_blank" rel="noopener">Irvine Weekly</a></li>
+      <li><a href="http://www.arts.uci.edu/event/flat-tongue-lies" target="_blank" rel="noopener">University of California, Irvine</a></li>
+      <li><a href="http://showerofkunst.com/sok/2018/12/15/images-flat-as-the-tongue-lies/" target="_blank" rel="noopener">Shower of Kunst</a></li>
+    </ul>
+
+    <nav class="next-work" aria-label="Other works">
+      <a href="../works/toll.html" aria-label="Previous work: Toll 2018">←</a>
+      <a href="../index.html">All work</a>
+      <a href="../works/prelude.html" aria-label="Next work: Prelude 2018">→</a>
+    </nav>
+  </main>
+
+</body>
+</html>
